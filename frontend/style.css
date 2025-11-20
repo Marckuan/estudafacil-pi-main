@@ -1,0 +1,344 @@
+/* ============================================= */
+/* STYLE.CSS - ESTUDAFÁCIL STYLES */
+/* ============================================= */
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ============================================= */
+/* CARDS E LAYOUT */
+/* ============================================= */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.subject-card {
+    border-left: 4px solid var(--primary-color);
+}
+
+/* ============================================= */
+/* TAREFAS */
+/* ============================================= */
+
+.task-item {
+    padding: 12px;
+    margin-bottom: 8px;
+    background-color: white;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+    transition: all 0.2s ease;
+}
+
+.task-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(4px);
+}
+
+.task-item.completed {
+    opacity: 0.7;
+    background-color: #e9ecef;
+}
+
+.task-item.completed .form-check-input:checked {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.task-item .form-check-input {
+    margin-top: 0.3rem;
+}
+
+/* ============================================= */
+/* BOTÕES */
+/* ============================================= */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+    transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transform: translateY(-1px);
+}
+
+/* ============================================= */
+/* FORMULÁRIOS */
+/* ============================================= */
+
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    transform: translateY(-1px);
+}
+
+.form-control-color {
+    height: 45px;
+    padding: 5px;
+}
+
+/* ============================================= */
+/* MODAIS */
+/* ============================================= */
+
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+    border-bottom: 1px solid #eee;
+    padding: 20px;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.modal-footer {
+    border-top: 1px solid #eee;
+    padding: 20px;
+}
+
+.btn-close:focus {
+    box-shadow: none;
+}
+
+/* ============================================= */
+/* NAVBAR */
+/* ============================================= */
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+/* ============================================= */
+/* DROPDOWN */
+/* ============================================= */
+
+.dropdown-menu {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 8px;
+}
+
+.dropdown-item {
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 2px 0;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #e9ecef;
+    transform: translateX(4px);
+}
+
+/* ============================================= */
+/* TEXTO E TIPOGRAFIA */
+/* ============================================= */
+
+.text-muted {
+    color: #6c757d !important;
+}
+
+.card-title {
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+/* ============================================= */
+/* AVATAR E PERFIL */
+/* ============================================= */
+
+.avatar-placeholder {
+    background: linear-gradient(135deg, var(--primary-color), #0056b3);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* ============================================= */
+/* ANIMAÇÕES */
+/* ============================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.5s ease;
+}
+
+/* ============================================= */
+/* RESPONSIVIDADE */
+/* ============================================= */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+    
+    .btn-group {
+        flex-direction: column;
+    }
+    
+    .btn-group .btn {
+        margin-bottom: 5px;
+        border-radius: 6px !important;
+    }
+}
+
+/* ============================================= */
+/* SCROLLBAR PERSONALIZADA */
+/* ============================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0056b3;
+}
+
+/* ============================================= */
+/* ESTADOS ESPECIAIS */
+/* ============================================= */
+
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* ============================================= */
+/* UTILITÁRIOS */
+/* ============================================= */
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.shadow-sm {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.rounded-lg {
+    border-radius: 12px !important;
+}
+
+/* ============================================= */
+/* CORES DAS DISCIPLINAS */
+/* ============================================= */
+
+.subject-color-red { border-left-color: #dc3545 !important; }
+.subject-color-blue { border-left-color: #007bff !important; }
+.subject-color-green { border-left-color: #28a745 !important; }
+.subject-color-yellow { border-left-color: #ffc107 !important; }
+.subject-color-purple { border-left-color: #6f42c1 !important; }
+.subject-color-pink { border-left-color: #e83e8c !important; }
+.subject-color-orange { border-left-color: #fd7e14 !important; }
+.subject-color-teal { border-left-color: #20c997 !important; }
